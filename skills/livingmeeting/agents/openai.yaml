@@ -1,0 +1,13 @@
+interface:
+  display_name: "LivingMeeting"
+  short_description: "Turn meetings into shared, usable work"
+  default_prompt: "Use $livingmeeting to find my open meeting action items."
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "livingmeeting"
+      description: "LivingMeeting meetings, agendas, transcripts, artifacts, and action items"
+      transport: "streamable_http"
+      url: "https://livingmeeting.com/api/mcp"
+policy:
+  allow_implicit_invocation: true

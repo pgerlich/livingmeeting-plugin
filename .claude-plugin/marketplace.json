@@ -1,0 +1,19 @@
+{
+  "name": "livingmeeting",
+  "description": "Official LivingMeeting plugin for Claude, ChatGPT, and Codex.",
+  "owner": {
+    "name": "LivingMeeting",
+    "email": "support@livingmeeting.com",
+    "url": "https://livingmeeting.com"
+  },
+  "plugins": [
+    {
+      "name": "livingmeeting",
+      "source": "./",
+      "description": "Find meetings, read transcripts and artifacts, manage agendas and action items, and keep meeting work moving.",
+      "version": "1.1.0",
+      "category": "productivity",
+      "tags": ["meetings", "collaboration", "action-items", "transcripts"]
+    }
+  ]
+}

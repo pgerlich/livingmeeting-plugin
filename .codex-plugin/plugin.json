@@ -1,0 +1,40 @@
+{
+  "name": "livingmeeting",
+  "version": "1.1.0",
+  "description": "Connect Codex and ChatGPT to your LivingMeeting workspace through the full LivingMeeting MCP server.",
+  "author": {
+    "name": "LivingMeeting",
+    "email": "support@livingmeeting.com",
+    "url": "https://livingmeeting.com"
+  },
+  "homepage": "https://livingmeeting.com/docs/ai-agents",
+  "repository": "https://github.com/pgerlich/livingmeeting-plugin",
+  "keywords": ["meetings", "transcripts", "agendas", "action-items", "productivity"],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "LivingMeeting",
+    "shortDescription": "Turn meetings into shared, usable work.",
+    "longDescription": "Connect Codex and ChatGPT to the meetings your team already runs in LivingMeeting. Find past conversations, read transcripts and summaries, review artifacts and pinned work, track action items, and create or update meetings and agendas with your approval.",
+    "developerName": "LivingMeeting",
+    "category": "Productivity",
+    "capabilities": ["Read", "Write"],
+    "websiteURL": "https://livingmeeting.com",
+    "privacyPolicyURL": "https://livingmeeting.com/privacy",
+    "termsOfServiceURL": "https://livingmeeting.com/terms",
+    "defaultPrompt": [
+      "Show me my open action items from recent meetings.",
+      "Find the meeting where we discussed the launch date.",
+      "Summarize my latest project update meeting."
+    ],
+    "brandColor": "#C45F3B",
+    "composerIcon": "./assets/icon.png",
+    "logo": "./assets/logo.png",
+    "screenshots": [
+      "./assets/screenshot-1.png",
+      "./assets/screenshot-2.png",
+      "./assets/screenshot-3.png",
+      "./assets/screenshot-4.png"
+    ]
+  }
+}

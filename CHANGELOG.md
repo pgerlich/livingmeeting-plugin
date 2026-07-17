@@ -2,6 +2,12 @@
 
 All notable changes to the LivingMeeting plugin are documented here.
 
+## 1.1.1 - 2026-07-16
+
+- Replaced the obsolete marketplace wordmark with the current terracotta
+  LivingMeeting pulse mark.
+- Removed the obsolete logo asset from the universal plugin package.
+
 ## 1.1.0 - 2026-07-16
 
 - Published one universal package for Claude, ChatGPT, and Codex.

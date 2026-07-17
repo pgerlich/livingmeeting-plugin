@@ -2,7 +2,7 @@
   "name": "livingmeeting",
   "displayName": "LivingMeeting",
   "description": "Connect Claude to your LivingMeeting workspace to find meetings, read transcripts and artifacts, manage agendas, track action items, and create or update meetings.",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "author": {
     "name": "LivingMeeting",
     "email": "support@livingmeeting.com",
